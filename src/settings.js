@@ -1,0 +1,1 @@
+module.exports={"projectTitle":"WorldMall","countryCode":"1","hideLoginProtocol":false,"hideSellerLevel":false,"networkBaseUrl":"https://api.example.com","merchantUrl":"https://merchant.example.com","cdnDomain":"https://cdn.example.com","deployConfig":{"baseUrl":"/","baseApi":"/api","useMock":false},"faviconPath":"/favicon.ico","sidebarLogoPath":"/favicon.ico"}

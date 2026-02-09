@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <!-- <meta name="description" content="安全的商家管理平台，为商家提供一站式服务">
+    <meta name="keywords" content="商家平台,安全登录,商家管理"> -->
+  <!-- 安全相关标记 -->
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <!-- 添加不含欺骗性内容的声明 -->
+  <meta name="google" content="notranslate">
+  <!-- 防止被当作钓鱼网站的其他元标签 -->
+  <!-- <meta name="robots" content="index, follow"> -->
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#1552F0">
+  <!-- <meta property="og:type" content="website">
+    <meta property="og:title" content="商家管理平台 - 安全登录">
+    <meta property="og:description" content="安全的商家管理平台，为商家提供一站式服务"> -->
+  <!-- <link rel="icon" type="image/svg+xml" href="favicon.ico" /> -->
+  <link rel="icon" type="image/svg+xml" href="<%= faviconPath %>" />
+  <title>
+    <%= webpackConfig.name %>
+  </title>
+  <script>
+    const is_mobile = () => {
+      var regex_match = /(nokia|iphone|android|motorola|^mot-|softbank|foma|docomo|kddi|up.browser|up.link|htc|dopod|blazer|netfront|helio|hosin|huawei|novarra|CoolPad|webos|techfaith|palmsource|blackberry|alcatel|amoi|ktouch|nexian|samsung|^sam-|s[cg]h|^lge|ericsson|philips|sagem|wellcom|bunjalloo|maui|symbian|smartphone|midp|wap|phone|windows ce|iemobile|^spice|^bird|^zte-|longcos|pantech|gionee|^sie-|portalmmm|jigs browser|hiptop|^benq|haier|^lct|operas*mobi|opera*mini|320x320|240x320|176x220)/i;
+      var u = navigator.userAgent;
+      if (null == u) {
+        return true;
+      }
+      var result = regex_match.exec(u);
+      if (null == result) {
+        return false
+      } else {
+        return true
+      }
+    }
+    if (is_mobile()) {
+      location.href = location.origin + '/www/'
+    }
+  </script>
+</head>
+
+<body>
+  <div id="app"></div>
+  <!-- built files will be auto injected -->
+</body>
+
+</html>
